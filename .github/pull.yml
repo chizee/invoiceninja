@@ -1,0 +1,6 @@
+version: "1"
+rules:
+  - base: v5-stable
+    upstream: invoiceninja:v5-stable
+    mergeMethod: hardreset
+    mergeUnstable: true
